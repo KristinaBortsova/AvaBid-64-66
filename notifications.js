@@ -101,7 +101,7 @@ document.addEventListener('DOMContentLoaded', () => {
                     <div ${isClickable} class="notif-item ${readClass} ${clickableClass}">
                         <div class="notif-title">${n.title}</div>
                         <div class="notif-message">${n.message}</div>
-                        ${n.linkUrl ? `<div class="notif-link-hint">👉 Нажмите, чтобы перейти в чат</div>` : ''}
+                        ${n.linkUrl ? `<div class="notif-link-hint">Нажмите, чтобы перейти в чат</div>` : ''}
                         <div class="notif-date">${new Date(n.createdAt).toLocaleString('ru-RU')}</div>
                     </div>
                     `;

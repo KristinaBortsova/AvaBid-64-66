@@ -1,9 +1,8 @@
 import express from 'express';
-import { PrismaClient } from '@prisma/client';
+import prisma from '../prisma.js';
 import { authenticateToken } from '../middleware/auth.js';
 
 const router = express.Router();
-const prisma = new PrismaClient();
 
 // Закрывает истекшие лоты и один раз создаёт чат + уведомления участникам.
 // Функция вызывается и при загрузке списка, и при открытии конкретного лота.
