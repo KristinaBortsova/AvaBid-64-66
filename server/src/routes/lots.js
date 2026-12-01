@@ -116,8 +116,8 @@ async function closeExpiredLots() {
 
 // GET /api/lots — все активные лоты
 router.get('/', async (req, res) => {
+  await closeExpiredLots();
   try {
-    await closeExpiredLots();
     const { categoryId } = req.query;
 
     let whereCondition = { status: { name: 'Активен' } };

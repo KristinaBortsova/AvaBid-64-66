@@ -11,7 +11,7 @@ router.get('/', async (req, res) => {
     });
     res.json(categories);
   } catch (error) {
-    console.error(error);
+    console.error('[ERROR /api/categories]', error);
     res.status(500).json({ error: 'Ошибка сервера' });
   }
 });
